@@ -4,41 +4,65 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Shital Avhad | Angular & Full-Stack Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+  <!-- Scroll progress + cursor glow -->
+  <div class="scroll-progress" id="scroll-progress"></div>
+  <div class="cursor-glow" id="cursor-glow"></div>
+
   <!-- Navigation -->
   <nav>
-    <div class="logo">Shital</div>
+    <div class="logo">Shital<span>.</span></div>
     <ul class="nav-links">
       <li><a href="#about">About</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#contact">Contact</a></li>
+      <li><button class="theme-toggle" id="theme-toggle" aria-label="Toggle light and dark theme">🌙</button></li>
     </ul>
   </nav>
 
   <!-- Hero Section -->
   <header class="hero">
-    <h1>Hi, I'm Shital Avhad</h1>
-    <h2>Angular Developer & Full-Stack Software Engineer (Angular & Node.js)</h2>
-    <p>
-      Software Engineer with 2 years of experience building scalable, component-based Angular web applications, 
-      TypeScript architectures, and secure Node.js RESTful APIs across the full SDLC.
-    </p>
-    <div class="btn-group">
-      <a href="#projects" class="btn btn-primary">View Projects</a>
-      <a href="#contact" class="btn btn-outline">Hire Me</a>
-      <a href="https://linkedin.com/in/shital-avhad" target="_blank" class="btn btn-outline">LinkedIn</a>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <div class="hero-grid">
+      <div class="hero-inner">
+        <h1><span class="hello">Hi, I'm</span><span class="gradient-text">Shital Avhad</span></h1>
+        <h2>Angular Developer & Full-Stack Software Engineer (Angular & Node.js)</h2>
+        <p>
+          Software Engineer with 2 years of experience building scalable, component-based Angular web applications, 
+          TypeScript architectures, and secure Node.js RESTful APIs across the full SDLC.
+        </p>
+        <div class="btn-group">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-outline">Hire Me</a>
+          <a href="https://linkedin.com/in/shital-avhad" target="_blank" class="btn btn-outline">LinkedIn</a>
+        </div>
+      </div>
+
+      <div class="code-window" aria-hidden="true">
+        <div class="code-bar">
+          <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
+          <span class="code-file">shital.component.ts</span>
+        </div>
+        <pre><code id="code"></code><span class="caret"></span></pre>
+      </div>
     </div>
   </header>
 
   <!-- About Section -->
   <section id="about" class="container">
-    <h2 class="section-title">About Me</h2>
-    <div class="card">
+    <h2 class="section-title reveal">About Me</h2>
+    <div class="card reveal">
       <p class="muted-text">
         I am an <strong>Angular & Full-Stack Software Engineer</strong> based in Nashik/Mumbai, Maharashtra, with 2 years of hands-on experience at <strong>NeoSoft</strong>. 
         On the frontend, I specialize in crafting responsive, modular enterprise applications using <strong>Angular (v18/19), TypeScript, RxJS, Angular Material, and Reactive Forms</strong>, including leading seamless framework upgrades. 
@@ -49,9 +73,9 @@
 
   <!-- Skills Section -->
   <section id="skills" class="container">
-    <h2 class="section-title">Technical Skills</h2>
+    <h2 class="section-title reveal">Technical Skills</h2>
     <div class="skills-grid">
-      <div class="card">
+      <div class="card reveal">
         <h3>Frontend (Angular Ecosystem)</h3>
         <div class="tags">
           <span class="tag">Angular 18 / 19</span>
@@ -64,7 +88,7 @@
           <span class="tag">HTML5, CSS3 & Bootstrap</span>
         </div>
       </div>
-      <div class="card">
+      <div class="card reveal">
         <h3>Backend & Databases</h3>
         <div class="tags">
           <span class="tag">Node.js</span>
@@ -75,7 +99,7 @@
           <span class="tag">Java</span>
         </div>
       </div>
-      <div class="card">
+      <div class="card reveal">
         <h3>Security & Auth</h3>
         <div class="tags">
           <span class="tag">JWT Authentication</span>
@@ -83,7 +107,7 @@
           <span class="tag">Route Guards & Interceptors</span>
         </div>
       </div>
-      <div class="card">
+      <div class="card reveal">
         <h3>Tools & Workflow</h3>
         <div class="tags">
           <span class="tag">Git & GitHub</span>
@@ -97,11 +121,11 @@
 
   <!-- Projects Section -->
   <section id="projects" class="container">
-    <h2 class="section-title">Featured Projects</h2>
+    <h2 class="section-title reveal">Featured Projects</h2>
     <div class="projects-grid">
       
       <!-- Project 1 -->
-      <div class="card project-card">
+      <div class="card project-card reveal">
         <h3>KVS Salary Portal (Angular 18 &rarr; 19)</h3>
         <p>
           An enterprise HR and payroll portal supporting employee management, leave workflows, pay bill generation, and salary slips. 
@@ -120,7 +144,7 @@
       </div>
 
       <!-- Project 2 -->
-      <div class="card project-card">
+      <div class="card project-card reveal">
         <h3>Tiffin Management Service (Full-Stack)</h3>
         <p>
           A full-stack tiffin subscription and order management system covering customer onboarding, meal plans, and daily order tracking. 
@@ -143,9 +167,9 @@
 
   <!-- Experience & Education Section -->
   <section id="experience" class="container">
-    <h2 class="section-title">Experience & Education</h2>
+    <h2 class="section-title reveal">Experience & Education</h2>
     
-    <div class="timeline-item">
+    <div class="timeline-item reveal">
       <h3>Associate Software Engineer (Angular & Node.js) — NeoSoft</h3>
       <span class="timeline-date">07/2024 – 06/2026 | Mumbai, Maharashtra</span>
       <ul>
@@ -156,12 +180,12 @@
       </ul>
     </div>
 
-    <div class="timeline-item">
+    <div class="timeline-item reveal">
       <h3>PG Diploma (CDAC) — MET Bandra, Mumbai</h3>
       <span class="timeline-date">09/2023 – 02/2024</span>
     </div>
 
-    <div class="timeline-item">
+    <div class="timeline-item reveal">
       <h3>B.E. in Computer Engineering — Matoshri College of Engineering, Nashik</h3>
       <span class="timeline-date">08/2019 – 07/2023 | CGPA: 9.15</span>
     </div>
@@ -169,7 +193,7 @@
 
   <!-- Contact Section -->
   <section id="contact" class="container">
-    <div class="contact-box">
+    <div class="contact-box reveal">
       <h2>Let's Work Together</h2>
       <p>
         I am actively looking for Angular Developer, Frontend Engineer, or Full-Stack (Angular + Node.js) Software Engineer roles. 
